@@ -1,7 +1,7 @@
 {
   "source": "zibo",
-  "updatedAt": "2026-12-13T02:42:53.386Z",
-  "count": 5,
+  "updatedAt": "2026-12-13T17:21:31.049Z",
+  "count": 11,
   "items": [
     {
       "rank": 1,
@@ -32,6 +32,42 @@
       "title": "淄博市205万余亩秋粮收获已超八成",
       "url": "http://www.zbnews.net/content/2026-10/10/content_3203924.html",
       "meta": "zbnews.net"
+    },
+    {
+      "rank": 1,
+      "title": "(寻味中华丨技艺)千年窑火续“新柴” _淄博_ 琉璃潮出圈",
+      "url": "http://baijiahao.baidu.com/s?id=1884423798187602016&wfr=spider&for=pc",
+      "meta": "baijiahao.baidu.com"
+    },
+    {
+      "rank": 2,
+      "title": "企业开证明不再“跑马拉松”,_淄博_ 用一份信用报告替代50多个领域证明",
+      "url": "http://baijiahao.baidu.com/s?id=1884418310752712634&wfr=spider&for=pc",
+      "meta": "baijiahao.baidu.com"
+    },
+    {
+      "rank": 3,
+      "title": "创业者说⑲|孙英杰:扎根 _淄博_ 把养老服务送进千家万户",
+      "url": "https://baijiahao.baidu.com/s?id=1884447740667155698&wfr=spider&for=pc",
+      "meta": "baijiahao.baidu.com"
+    },
+    {
+      "rank": 4,
+      "title": "淄博_ 市发布最新人事任免",
+      "url": "http://baijiahao.baidu.com/s?id=1884428409801990687&wfr=spider&for=pc",
+      "meta": "baijiahao.baidu.com"
+    },
+    {
+      "rank": 5,
+      "title": "淄博_ 迎来今冬首场大范围降雪 南部山区下得大 下午可能还有小雪",
+      "url": "https://baijiahao.baidu.com/s?id=1884437606680753172&wfr=spider&for=pc",
+      "meta": "baijiahao.baidu.com"
+    },
+    {
+      "rank": 6,
+      "title": "情报站|_淄博_ 鲁山快速路发生多车相撞事故,雪天路滑注意安全!",
+      "url": "http://baijiahao.baidu.com/s?id=1884426457170774263&wfr=spider&for=pc",
+      "meta": "baijiahao.baidu.com"
     }
   ],
   "sections": [
@@ -74,7 +110,44 @@
     {
       "key": "province",
       "title": "省级媒体里的淄博",
-      "items": []
+      "items": [
+        {
+          "rank": 1,
+          "title": "(寻味中华丨技艺)千年窑火续“新柴” _淄博_ 琉璃潮出圈",
+          "url": "http://baijiahao.baidu.com/s?id=1884423798187602016&wfr=spider&for=pc",
+          "meta": "baijiahao.baidu.com"
+        },
+        {
+          "rank": 2,
+          "title": "企业开证明不再“跑马拉松”,_淄博_ 用一份信用报告替代50多个领域证明",
+          "url": "http://baijiahao.baidu.com/s?id=1884418310752712634&wfr=spider&for=pc",
+          "meta": "baijiahao.baidu.com"
+        },
+        {
+          "rank": 3,
+          "title": "创业者说⑲|孙英杰:扎根 _淄博_ 把养老服务送进千家万户",
+          "url": "https://baijiahao.baidu.com/s?id=1884447740667155698&wfr=spider&for=pc",
+          "meta": "baijiahao.baidu.com"
+        },
+        {
+          "rank": 4,
+          "title": "淄博_ 市发布最新人事任免",
+          "url": "http://baijiahao.baidu.com/s?id=1884428409801990687&wfr=spider&for=pc",
+          "meta": "baijiahao.baidu.com"
+        },
+        {
+          "rank": 5,
+          "title": "淄博_ 迎来今冬首场大范围降雪 南部山区下得大 下午可能还有小雪",
+          "url": "https://baijiahao.baidu.com/s?id=1884437606680753172&wfr=spider&for=pc",
+          "meta": "baijiahao.baidu.com"
+        },
+        {
+          "rank": 6,
+          "title": "情报站|_淄博_ 鲁山快速路发生多车相撞事故,雪天路滑注意安全!",
+          "url": "http://baijiahao.baidu.com/s?id=1884426457170774263&wfr=spider&for=pc",
+          "meta": "baijiahao.baidu.com"
+        }
+      ]
     }
   ]
 }
